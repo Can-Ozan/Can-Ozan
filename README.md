@@ -1,131 +1,109 @@
+<!-- Engineering Blueprint / profile README -->
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Can-Ozan/Can-Ozan/main/assets/hero-dev-v2.svg" width="100%" alt="Animated developer terminal profile" />
+<img src="assets/blueprint-hero.svg" width="100%" alt="Yusuf Can Ozan — Full-stack developer. Developer tools, secure APIs, local-first apps." />
 
 <br/>
 
-I build practical software with a focus on **clean architecture, useful developer experience, privacy, and reliability**.
-
-<br/><br/>
-
-<img src="https://raw.githubusercontent.com/Can-Ozan/Can-Ozan/main/assets/status-pulse.svg" width="100%" alt="Current developer status" />
-
-</div>
-
----
-
-## About
-
-I'm a web developer who enjoys building products that are actually useful — from browser-based developer tools to desktop applications and security utilities.
-
-- **Frontend:** React, TypeScript, Vite, Tailwind CSS
-- **Software:** Node.js, Python, Go
-- **Focus:** developer tooling, local-first apps, automation, API security
-- **Quality:** accessibility, testing, CI/CD, maintainable architecture
-
----
-
-## Engineering Focus
-
-- **Developer experience** — building small, reliable tools that remove friction from everyday workflows.
-- **Local-first applications** — keeping user data close, minimizing unnecessary backend dependencies, and supporting offline use.
-- **Application security** — making API behavior easier to inspect through practical checks and clear reports.
-- **Automation & quality** — improving repeatability with testing, CI/CD, and maintainable project structure.
-
----
-
-## Featured Projects
-
-### 🧰 [DevToolbox](https://github.com/Can-Ozan/DevToolbox)
-
-> **37 local-first developer tools. One workspace. Zero backend.**
-
-A React + TypeScript PWA for everyday developer workflows with formatters, converters, image/PDF tools, ZIP utilities, workspace collections, package analysis, QR generation, regex testing, hashing, JWT inspection, and a reusable IndexedDB workspace.
-
-**Highlights:** local-first processing · PWA/offline support · Workspace collections · package analysis · multi-browser testing · GitHub Pages
-
-[Live Demo](https://can-ozan.github.io/DevToolbox/) · [Source](https://github.com/Can-Ozan/DevToolbox)
-
-`React 19` `TypeScript 6` `Vite 8` `Tailwind CSS 4` `PWA`
-
----
-
-### 🛡️ [APIScan](https://github.com/Can-Ozan/api-security-scanner)
-
-> **Concurrent REST API security scanner written in Go.**
-
-Built for practical security auditing and CI/CD workflows with checks for security headers, CORS, TLS, cookies, and dangerous HTTP methods.
-
-**Highlights:** concurrent scanning · JSON/HTML/SARIF reports · severity thresholds · Docker support
-
-[Source](https://github.com/Can-Ozan/api-security-scanner)
-
-`Go` `Security` `CLI` `Docker` `SARIF`
-
----
-
-## More Projects
-
-| Project | What it focuses on | Stack |
-| --- | --- | --- |
-| [Developer Portfolio](https://github.com/Can-Ozan/Can-Ozan.github.io) | Interactive portfolio powered by real GitHub project data | React · TypeScript · GitHub API |
-| [YouTube Downloader Pro v7](https://github.com/Can-Ozan/Youtube-Downloader-Pro-v7.0) | Desktop media workflow, queue/history, FFmpeg processing | Python · PySide6 · FFmpeg |
-| [Password Strength Checker](https://github.com/Can-Ozan/Password-Strength-Checker) | Local password analysis with instant feedback | TypeScript · Security |
-
----
-
-## Tech Stack
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Can-Ozan/Can-Ozan/main/assets/stack-marquee.svg" width="100%" alt="Animated technology stack" />
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0B1220?style=for-the-badge&logo=githubpages&logoColor=5EEAD4)](https://can-ozan.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0B1220?style=for-the-badge&logo=linkedin&logoColor=60A5FA)](https://www.linkedin.com/in/yusufcanozan)
+[![X](https://img.shields.io/badge/X-0B1220?style=for-the-badge&logo=x&logoColor=E2E8F0)](https://x.com/yusfcnozn)
+[![Email](https://img.shields.io/badge/EMAIL-0B1220?style=for-the-badge&logo=gmail&logoColor=A78BFA)](mailto:yusufcanozan9@gmail.com)
 
 </div>
 
----
+## 01 / The build philosophy
 
-## What I Care About
+I’m **Yusuf Can Ozan**, a full-stack developer building practical software across web, desktop and security. I care about tools that respect the user, reduce friction and remain maintainable long after the first release.
+
+> **Useful by design. Reliable by engineering. Private by default, where possible.**
+
+| Design principle | What it means in practice |
+| :--- | :--- |
+| **Developer experience** | Less friction, clear interfaces and predictable workflows. |
+| **Local-first** | Keep data close to the user; avoid unnecessary backend dependencies. |
+| **Security** | Make API behavior visible and security checks reproducible. |
+| **Engineering quality** | Accessible UI, tests, CI/CD and clean architecture. |
+
+## 02 / Selected work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Can-Ozan/DevToolbox"><img src="assets/blueprint-devtoolbox.svg" width="100%" alt="DevToolbox project — local-first developer workspace" /></a>
+<h3>DevToolbox</h3>
+<p>A collection of 37 local-first developer tools in a single workspace. Format, convert, inspect and organize data without a backend.</p>
+<p><code>Offline PWA</code> <code>IndexedDB</code> <code>Browser tools</code></p>
+<p><a href="https://can-ozan.github.io/DevToolbox/"><strong>Live demo ↗</strong></a> · <a href="https://github.com/Can-Ozan/DevToolbox">Source code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Can-Ozan/api-security-scanner"><img src="assets/blueprint-apiscan.svg" width="100%" alt="APIScan project — concurrent API security scanner" /></a>
+<h3>APIScan</h3>
+<p>A concurrent REST API security scanner written in Go, built for practical audits and automated CI/CD checks.</p>
+<p><code>Concurrent scans</code> <code>SARIF / JSON / HTML</code> <code>Docker</code></p>
+<p><a href="https://github.com/Can-Ozan/api-security-scanner"><strong>Explore project ↗</strong></a></p>
+</td>
+</tr>
+</table>
+
+**More from the workshop**
+
+| Project | Focus | Stack |
+| :--- | :--- | :--- |
+| [Developer Portfolio](https://github.com/Can-Ozan/Can-Ozan.github.io) | Interactive portfolio powered by GitHub project data | React · TypeScript · GitHub API |
+| [YouTube Downloader Pro v7](https://github.com/Can-Ozan/Youtube-Downloader-Pro-v7.0) | Desktop media workflows, queue/history and FFmpeg processing | Python · PySide6 · FFmpeg |
+| [Password Strength Checker](https://github.com/Can-Ozan/Password-Strength-Checker) | Local password analysis and immediate feedback | TypeScript · Security |
+
+[Explore all public repositories ↗](https://github.com/Can-Ozan?tab=repositories)
+
+## 03 / Technology map
 
 <div align="center">
 
-`Clean architecture` · `Useful UX` · `Local-first software` · `Accessibility` · `Testing` · `Automation` · `Security`
+| Layer | Toolkit |
+| :--- | :--- |
+| **Interface** | <img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind&amp;theme=dark" alt="React, TypeScript, Vite, Tailwind CSS" /> |
+| **Application & tooling** | <img src="https://skillicons.dev/icons?i=nodejs,python,go&amp;theme=dark" alt="Node.js, Python, Go" /> |
+| **Delivery & automation** | <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker&amp;theme=dark" alt="Git, GitHub, GitHub Actions, Docker" /> |
 
 </div>
 
----
+## 04 / Engineering notebook
 
-## GitHub Activity & Momentum
+```ts
+const engineering = {
+  interests: ["developer tooling", "local-first software", "API security"],
+  priorities: ["clean architecture", "accessibility", "testing", "automation"],
+  workflow: ["understand", "design", "implement", "verify", "iterate"],
+} as const;
+```
+
+## 05 / Open-source activity
 
 <div align="center">
-
-`building consistently` · `shipping often` · `learning continuously`
-
-</div>
-
-<div align="center">
-
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Can-Ozan&theme=github_dark" alt="GitHub stats" />
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Can-Ozan&theme=github_dark" alt="Repositories per language" />
+<a href="https://github.com/Can-Ozan?tab=repositories">
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Can-Ozan&amp;theme=github_dark" alt="GitHub activity statistics" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Can-Ozan&amp;theme=github_dark" alt="Repository language distribution" />
+</a>
 
 <br/>
 
-<img width="55%" src="https://streak-stats.demolab.com?user=Can-Ozan&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
+<a href="https://github.com/Can-Ozan">
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Can-Ozan&amp;theme=github_dark" alt="GitHub contribution activity timeline" />
+</a>
 
 </div>
 
 ---
 
-## Contact
-
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-can--ozan.github.io-7C3AED?style=flat-square&logo=githubpages&logoColor=white)](https://can-ozan.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yusuf_Can_Ozan-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yusufcanozan)
-[![X](https://img.shields.io/badge/X-@yusfcnozn-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/yusfcnozn)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:yusufcanozan9@gmail.com)
+**BUILD WITH PURPOSE.**
 
-<br/><br/>
+[Website](https://can-ozan.github.io/) · [LinkedIn](https://www.linkedin.com/in/yusufcanozan) · [Get in touch](mailto:yusufcanozan9@gmail.com)
 
-![Profile Views](https://komarev.com/ghpvc/?username=Can-Ozan&style=flat-square&color=7C3AED)
+<img src="https://komarev.com/ghpvc/?username=Can-Ozan&amp;style=flat-square&amp;color=0d9488&amp;label=PROFILE+VIEWS" alt="Profile views" />
+
+<sub>ENGINEERING BLUEPRINT / CO</sub>
 
 </div>
