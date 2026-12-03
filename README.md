@@ -63,14 +63,27 @@ I build web applications, desktop utilities and security tools that simplify eve
 
 <div align="center">
 
-<a href="https://github.com/Can-Ozan">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Can-Ozan&amp;theme=github_dark" width="100%" alt="GitHub contribution activity" />
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Can-Ozan&amp;theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Can-Ozan&amp;theme=github" width="48%" alt="GitHub statistics: contributions, repositories and activity" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Can-Ozan&amp;theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Can-Ozan&amp;theme=github" width="48%" alt="Programming languages by repository" />
+</picture>
 
-<a href="https://github.com/Can-Ozan?tab=repositories">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Can-Ozan&amp;theme=github_dark" width="48%" alt="GitHub statistics" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Can-Ozan&amp;theme=github_dark" width="48%" alt="Repository languages" />
-</a>
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Can-Ozan&amp;theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Can-Ozan&amp;theme=github" width="97%" alt="GitHub contribution activity over time" />
+</picture>
+
+</div>
+
+<div align="center">
+
+[View GitHub activity →](https://github.com/Can-Ozan) &nbsp;·&nbsp; [Explore repositories →](https://github.com/Can-Ozan?tab=repositories)
 
 </div>
 
