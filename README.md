@@ -1,109 +1,121 @@
-<!-- Engineering Blueprint / profile README -->
+<!-- Personal portfolio / Code & Craft -->
 <div align="center">
 
-<img src="assets/blueprint-hero.svg" width="100%" alt="Yusuf Can Ozan — Full-stack developer. Developer tools, secure APIs, local-first apps." />
+<img src="assets/studio-cover.svg" width="100%" alt="Yusuf Can Ozan — Full-stack developer. Think clearly. Build usefully." />
 
-<br/>
+**I build practical software for the way people work.**
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0B1220?style=for-the-badge&logo=githubpages&logoColor=5EEAD4)](https://can-ozan.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0B1220?style=for-the-badge&logo=linkedin&logoColor=60A5FA)](https://www.linkedin.com/in/yusufcanozan)
-[![X](https://img.shields.io/badge/X-0B1220?style=for-the-badge&logo=x&logoColor=E2E8F0)](https://x.com/yusfcnozn)
-[![Email](https://img.shields.io/badge/EMAIL-0B1220?style=for-the-badge&logo=gmail&logoColor=A78BFA)](mailto:yusufcanozan9@gmail.com)
+[Portfolio ↗](https://can-ozan.github.io/) &nbsp;·&nbsp; [LinkedIn ↗](https://www.linkedin.com/in/yusufcanozan) &nbsp;·&nbsp; [X ↗](https://x.com/yusfcnozn) &nbsp;·&nbsp; [Email ↗](mailto:yusufcanozan9@gmail.com)
 
 </div>
 
-## 01 / The build philosophy
+<br/>
 
-I’m **Yusuf Can Ozan**, a full-stack developer building practical software across web, desktop and security. I care about tools that respect the user, reduce friction and remain maintainable long after the first release.
+## Selected work
 
-> **Useful by design. Reliable by engineering. Private by default, where possible.**
+<sub>01 — PROJECTS I'M BUILDING</sub>
 
-| Design principle | What it means in practice |
-| :--- | :--- |
-| **Developer experience** | Less friction, clear interfaces and predictable workflows. |
-| **Local-first** | Keep data close to the user; avoid unnecessary backend dependencies. |
-| **Security** | Make API behavior visible and security checks reproducible. |
-| **Engineering quality** | Accessible UI, tests, CI/CD and clean architecture. |
-
-## 02 / Selected work
+<br/>
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Can-Ozan/DevToolbox"><img src="assets/blueprint-devtoolbox.svg" width="100%" alt="DevToolbox project — local-first developer workspace" /></a>
-<h3>DevToolbox</h3>
-<p>A collection of 37 local-first developer tools in a single workspace. Format, convert, inspect and organize data without a backend.</p>
-<p><code>Offline PWA</code> <code>IndexedDB</code> <code>Browser tools</code></p>
-<p><a href="https://can-ozan.github.io/DevToolbox/"><strong>Live demo ↗</strong></a> · <a href="https://github.com/Can-Ozan/DevToolbox">Source code</a></p>
+<td width="49%" valign="middle">
+<a href="https://can-ozan.github.io/DevToolbox/"><img src="assets/studio-devtoolbox.svg" width="100%" alt="DevToolbox — 37 local-first tools, zero backend" /></a>
 </td>
-<td width="50%" valign="top">
-<a href="https://github.com/Can-Ozan/api-security-scanner"><img src="assets/blueprint-apiscan.svg" width="100%" alt="APIScan project — concurrent API security scanner" /></a>
+<td width="51%" valign="middle">
+<h3>DevToolbox <sup>v4.1</sup></h3>
+<p>A private, browser-based workspace for everyday developer tasks. 37 tools for formatting, conversion, inspection and file management.</p>
+<p><code>React</code> <code>TypeScript</code> <code>IndexedDB</code> <code>PWA</code></p>
+<a href="https://can-ozan.github.io/DevToolbox/"><strong>Try it live ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/Can-Ozan/DevToolbox">Repository</a>
+</td>
+</tr>
+<tr>
+<td width="49%" valign="middle">
+<a href="https://github.com/Can-Ozan/api-security-scanner"><img src="assets/studio-apiscan.svg" width="100%" alt="APIScan — concurrent REST API security scanner" /></a>
+</td>
+<td width="51%" valign="middle">
 <h3>APIScan</h3>
-<p>A concurrent REST API security scanner written in Go, built for practical audits and automated CI/CD checks.</p>
-<p><code>Concurrent scans</code> <code>SARIF / JSON / HTML</code> <code>Docker</code></p>
-<p><a href="https://github.com/Can-Ozan/api-security-scanner"><strong>Explore project ↗</strong></a></p>
+<p>A concurrent REST API auditing CLI that helps developers inspect security headers, CORS, TLS, cookies and HTTP methods.</p>
+<p><code>Go</code> <code>Docker</code> <code>SARIF</code> <code>CI/CD</code></p>
+<a href="https://github.com/Can-Ozan/api-security-scanner"><strong>Explore the project ↗</strong></a>
 </td>
 </tr>
 </table>
 
-**More from the workshop**
+**Also in my workshop**
 
-| Project | Focus | Stack |
-| :--- | :--- | :--- |
-| [Developer Portfolio](https://github.com/Can-Ozan/Can-Ozan.github.io) | Interactive portfolio powered by GitHub project data | React · TypeScript · GitHub API |
-| [YouTube Downloader Pro v7](https://github.com/Can-Ozan/Youtube-Downloader-Pro-v7.0) | Desktop media workflows, queue/history and FFmpeg processing | Python · PySide6 · FFmpeg |
-| [Password Strength Checker](https://github.com/Can-Ozan/Password-Strength-Checker) | Local password analysis and immediate feedback | TypeScript · Security |
+[Developer Portfolio](https://github.com/Can-Ozan/Can-Ozan.github.io) — interactive portfolio using GitHub data  
+[YouTube Downloader Pro v7](https://github.com/Can-Ozan/Youtube-Downloader-Pro-v7.0) — Python desktop media workflow with FFmpeg  
+[Password Strength Checker](https://github.com/Can-Ozan/Password-Strength-Checker) — local password analysis with immediate feedback
 
-[Explore all public repositories ↗](https://github.com/Can-Ozan?tab=repositories)
-
-## 03 / Technology map
-
-<div align="center">
-
-| Layer | Toolkit |
-| :--- | :--- |
-| **Interface** | <img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind&amp;theme=dark" alt="React, TypeScript, Vite, Tailwind CSS" /> |
-| **Application & tooling** | <img src="https://skillicons.dev/icons?i=nodejs,python,go&amp;theme=dark" alt="Node.js, Python, Go" /> |
-| **Delivery & automation** | <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker&amp;theme=dark" alt="Git, GitHub, GitHub Actions, Docker" /> |
-
-</div>
-
-## 04 / Engineering notebook
-
-```ts
-const engineering = {
-  interests: ["developer tooling", "local-first software", "API security"],
-  priorities: ["clean architecture", "accessibility", "testing", "automation"],
-  workflow: ["understand", "design", "implement", "verify", "iterate"],
-} as const;
-```
-
-## 05 / Open-source activity
-
-<div align="center">
-<a href="https://github.com/Can-Ozan?tab=repositories">
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Can-Ozan&amp;theme=github_dark" alt="GitHub activity statistics" />
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Can-Ozan&amp;theme=github_dark" alt="Repository language distribution" />
-</a>
+[View all repositories →](https://github.com/Can-Ozan?tab=repositories)
 
 <br/>
 
-<a href="https://github.com/Can-Ozan">
-<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Can-Ozan&amp;theme=github_dark" alt="GitHub contribution activity timeline" />
-</a>
+## Behind the code
+
+<sub>02 — ABOUT & APPROACH</sub>
+
+I’m a full-stack developer interested in the intersection of web applications, developer experience, automation and security. I enjoy turning complicated workflows into focused, useful software — with privacy, accessibility and maintainability in mind.
+
+| **Make it useful.** | **Keep it simple.** | **Build it to last.** |
+| :--- | :--- | :--- |
+| Solve real problems. | Favor local-first, clear interfaces and fewer unnecessary dependencies. | Test, automate and design for change. |
+
+<br/>
+
+## My toolkit
+
+<sub>03 — TECHNOLOGIES I WORK WITH</sub>
+
+<br/>
+
+<div align="center">
+
+[![Frontend: React, TypeScript, Vite and Tailwind CSS](https://skillicons.dev/icons?i=react,ts,vite,tailwind&theme=dark)](https://github.com/Can-Ozan?tab=repositories)
+[![Backend and tooling: Node.js, Python and Go](https://skillicons.dev/icons?i=nodejs,py,go&theme=dark)](https://github.com/Can-Ozan?tab=repositories)
+[![Engineering: Git, GitHub Actions and Docker](https://skillicons.dev/icons?i=git,githubactions,docker&theme=dark)](https://github.com/Can-Ozan?tab=repositories)
+
+**Frontend** &nbsp;·&nbsp; **Backend & tooling** &nbsp;·&nbsp; **Engineering & automation**
 
 </div>
+
+<br/>
+
+## In motion
+
+<sub>04 — GITHUB ACTIVITY</sub>
+
+<br/>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Can-Ozan&amp;theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Can-Ozan&amp;theme=github" width="100%" alt="GitHub contribution activity" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Can-Ozan&amp;theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Can-Ozan&amp;theme=github" width="48%" alt="GitHub statistics" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Can-Ozan&amp;theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Can-Ozan&amp;theme=github" width="48%" alt="Repository language distribution" />
+</picture>
+
+</div>
+
+<br/>
 
 ---
 
 <div align="center">
 
-**BUILD WITH PURPOSE.**
+### Have something interesting to build?
 
-[Website](https://can-ozan.github.io/) · [LinkedIn](https://www.linkedin.com/in/yusufcanozan) · [Get in touch](mailto:yusufcanozan9@gmail.com)
+[Visit my website](https://can-ozan.github.io/) &nbsp;·&nbsp; [Connect on LinkedIn](https://www.linkedin.com/in/yusufcanozan) &nbsp;·&nbsp; [Say hello](mailto:yusufcanozan9@gmail.com)
 
-<img src="https://komarev.com/ghpvc/?username=Can-Ozan&amp;style=flat-square&amp;color=0d9488&amp;label=PROFILE+VIEWS" alt="Profile views" />
-
-<sub>ENGINEERING BLUEPRINT / CO</sub>
+<sub>DESIGNED TO BE USEFUL. BUILT WITH CARE.</sub>
 
 </div>
