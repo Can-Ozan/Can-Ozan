@@ -65,40 +65,18 @@ I'm a full-stack developer who enjoys turning complex problems into simple, usef
 
 ## 🚀 Featured Projects
 
-### 🧰 [DevToolbox](https://github.com/Can-Ozan/DevToolbox)
-
-**37 developer tools. One workspace. Zero backend.**
-
-A local-first browser workspace for formatting, conversion, inspection and file management. Built with offline support and privacy in mind.
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
-
-[![Live Demo](https://img.shields.io/badge/Live_Demo-16A34A?style=for-the-badge&logo=githubpages&logoColor=white)](https://can-ozan.github.io/DevToolbox/)
-[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Can-Ozan/DevToolbox)
-
-### 🛡️ [APIScan](https://github.com/Can-Ozan/api-security-scanner)
-
-**Concurrent REST API security scanner written in Go.**
-
-Audit HTTP security headers, CORS, TLS, cookies and HTTP methods. Supports JSON, HTML and SARIF reports for automated CI/CD workflows.
-
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![SARIF](https://img.shields.io/badge/SARIF-8B5CF6?style=flat-square)
-![CLI](https://img.shields.io/badge/CLI-334155?style=flat-square)
-
-[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Can-Ozan/api-security-scanner)
+| Project | Description | Tech Stack | Links |
+| :--- | :--- | :--- | :---: |
+| 🧰 **[DevToolbox](https://github.com/Can-Ozan/DevToolbox)** | **37 tools. One workspace. Zero backend.**<br />Local-first developer workspace for formatting, conversion, inspection and file management. | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)<br />![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white) | [![Live Demo](https://img.shields.io/badge/Live_Demo-16A34A?style=flat-square&logo=githubpages&logoColor=white)](https://can-ozan.github.io/DevToolbox/)<br />[![Source](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Can-Ozan/DevToolbox) |
+| 🛡️ **[APIScan](https://github.com/Can-Ozan/api-security-scanner)** | **Concurrent REST API security scanner.**<br />Audits headers, CORS, TLS, cookies and HTTP methods. JSON, HTML and SARIF reports for CI/CD. | ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)<br />![SARIF](https://img.shields.io/badge/SARIF-8B5CF6?style=flat-square) ![CLI](https://img.shields.io/badge/CLI-334155?style=flat-square) | [![Source](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Can-Ozan/api-security-scanner) |
 
 ### 📦 More Projects
 
-| Project | Description | Technology |
-| :--- | :--- | :--- |
-| [Developer Portfolio](https://github.com/Can-Ozan/Can-Ozan.github.io) | Interactive portfolio powered by GitHub data | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TS-3178C6?style=flat-square&logo=typescript&logoColor=white) |
-| [YouTube Downloader Pro v7](https://github.com/Can-Ozan/Youtube-Downloader-Pro-v7.0) | Desktop media utility with FFmpeg | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-| [Password Strength Checker](https://github.com/Can-Ozan/Password-Strength-Checker) | Local password analysis | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
+| Project | Description | Tech Stack | Links |
+| :--- | :--- | :--- | :---: |
+| 🌐 **[Developer Portfolio](https://github.com/Can-Ozan/Can-Ozan.github.io)** | Interactive portfolio powered by GitHub data. | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) | [![Live](https://img.shields.io/badge/Live-16A34A?style=flat-square&logo=githubpages&logoColor=white)](https://can-ozan.github.io/)<br />[![Source](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Can-Ozan/Can-Ozan.github.io) |
+| 🎬 **[YouTube Downloader Pro v7](https://github.com/Can-Ozan/Youtube-Downloader-Pro-v7.0)** | Desktop media utility with FFmpeg. | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PySide6](https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white)<br />![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white) | [![Source](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Can-Ozan/Youtube-Downloader-Pro-v7.0) |
+| 🔐 **[Password Strength Checker](https://github.com/Can-Ozan/Password-Strength-Checker)** | Local password analysis with immediate feedback. | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) | [![Source](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Can-Ozan/Password-Strength-Checker) |
 
 [Explore all repositories →](https://github.com/Can-Ozan?tab=repositories)
 
