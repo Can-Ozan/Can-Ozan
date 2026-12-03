@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="150" viewBox="0 0 960 150" role="img" aria-labelledby="title">
+<title id="title">Thanks for visiting</title>
+<defs><linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#2563eb"/><stop offset="50%" stop-color="#7c3aed"/><stop offset="100%" stop-color="#9333ea"/></linearGradient><clipPath id="clip"><rect width="960" height="150" rx="10"/></clipPath></defs>
+<g clip-path="url(#clip)">
+<path d="M0 33Q120 105 240 66T480 33T720 66T960 33V150H0Z" fill="url(#gradient)" opacity=".35"/>
+<path d="M0 65Q120 4 240 65T480 65T720 65T960 65V150H0Z" fill="url(#gradient)"/>
+<text x="480" y="118" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" letter-spacing="4" text-anchor="middle" fill="#ffffff">THANKS FOR VISITING</text>
+</g></svg>

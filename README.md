@@ -91,10 +91,15 @@ I build web applications, desktop utilities and security tools that simplify eve
 
 <div align="center">
 
-### Let's build something useful.
+### Great software starts with an idea.
 
-[![Visit Portfolio](https://img.shields.io/badge/Visit_My_Portfolio-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white)](https://can-ozan.github.io/)
+Always building. Always learning. Always improving.
 
-<sub>Thanks for stopping by! ⭐</sub>
+[![Visit Portfolio](https://img.shields.io/badge/Visit_Portfolio-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white)](https://can-ozan.github.io/)
+[![Let's Connect](https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/yusufcanozan)
+
+<br />
+
+<img src="assets/gradient-footer.svg" width="100%" alt="Thanks for visiting" />
 
 </div>
