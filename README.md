@@ -1,83 +1,132 @@
-<!-- Ultra Minimal / Refined edition -->
+<!-- GitHub profile / colorful developer badges -->
 
 <div align="center">
 
-<sub>INDEPENDENT DEVELOPER · SOFTWARE &amp; ENGINEERING</sub>
+# Hi there, I'm Yusuf Can Ozan! 👋
 
-<h1>Yusuf Can Ozan.</h1>
+### Full-Stack Developer · Developer Tools · API Security
 
-<strong>Full-stack developer.</strong><br />
-Building useful software for developers.
+Building practical software with a focus on clean architecture, privacy and developer experience.
 
-<br />
+[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white)](https://can-ozan.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yusufcanozan)
+[![X](https://img.shields.io/badge/X-111111?style=for-the-badge&logo=x&logoColor=white)](https://x.com/yusfcnozn)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yusufcanozan9@gmail.com)
 
-<a href="https://can-ozan.github.io/">Website ↗</a> &nbsp;·&nbsp;
-<a href="https://www.linkedin.com/in/yusufcanozan">LinkedIn ↗</a> &nbsp;·&nbsp;
-<a href="https://x.com/yusfcnozn">X ↗</a> &nbsp;·&nbsp;
-<a href="mailto:yusufcanozan9@gmail.com">Email ↗</a>
+![Profile views](https://komarev.com/ghpvc/?username=Can-Ozan&color=7c3aed&style=flat-square&label=Profile+views)
 
 </div>
 
-<br />
+---
 
-## Selected work
+## 👨‍💻 About Me
 
-<sub>01 / DEVELOPER TOOLS</sub>
+I'm a full-stack developer who enjoys turning complex problems into simple, useful software. My projects range from modern web applications to desktop utilities and API security tools.
 
-### [DevToolbox ↗](https://github.com/Can-Ozan/DevToolbox)
+- 🛠️ Building developer tools and local-first applications.
+- 🔐 Exploring API security, automation and reliable software.
+- ⚡ Focused on performance, accessibility and maintainable code.
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+**Languages**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+
+**Frontend & Web**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white)
+
+**Backend & Desktop**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Qt](https://img.shields.io/badge/PySide6-41CD52?style=for-the-badge&logo=qt&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white)
+
+**Tools & DevOps**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+### 🧰 [DevToolbox](https://github.com/Can-Ozan/DevToolbox)
 
 **37 developer tools. One workspace. Zero backend.**
 
-A local-first browser workspace for formatting, conversion and file management.
+A local-first browser workspace for formatting, conversion, inspection and file management. Built with offline support and privacy in mind.
 
-`React` &nbsp; `TypeScript` &nbsp; `PWA`
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
 
-[Live application →](https://can-ozan.github.io/DevToolbox/) &nbsp;·&nbsp; [Source code →](https://github.com/Can-Ozan/DevToolbox)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-16A34A?style=for-the-badge&logo=githubpages&logoColor=white)](https://can-ozan.github.io/DevToolbox/)
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Can-Ozan/DevToolbox)
 
-<br />
+### 🛡️ [APIScan](https://github.com/Can-Ozan/api-security-scanner)
 
-<sub>02 / APPLICATION SECURITY</sub>
+**Concurrent REST API security scanner written in Go.**
 
-### [APIScan ↗](https://github.com/Can-Ozan/api-security-scanner)
+Audit HTTP security headers, CORS, TLS, cookies and HTTP methods. Supports JSON, HTML and SARIF reports for automated CI/CD workflows.
 
-**Inspect. Audit. Report.**
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![SARIF](https://img.shields.io/badge/SARIF-8B5CF6?style=flat-square)
+![CLI](https://img.shields.io/badge/CLI-334155?style=flat-square)
 
-Concurrent REST API security auditing, built for automated workflows.
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Can-Ozan/api-security-scanner)
 
-`Go` &nbsp; `Docker` &nbsp; `SARIF`
+### 📦 More Projects
 
-[Source code →](https://github.com/Can-Ozan/api-security-scanner)
+| Project | Description | Technology |
+| :--- | :--- | :--- |
+| [Developer Portfolio](https://github.com/Can-Ozan/Can-Ozan.github.io) | Interactive portfolio powered by GitHub data | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TS-3178C6?style=flat-square&logo=typescript&logoColor=white) |
+| [YouTube Downloader Pro v7](https://github.com/Can-Ozan/Youtube-Downloader-Pro-v7.0) | Desktop media utility with FFmpeg | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| [Password Strength Checker](https://github.com/Can-Ozan/Password-Strength-Checker) | Local password analysis | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
 
-<br />
+[Explore all repositories →](https://github.com/Can-Ozan?tab=repositories)
 
-<sub>03 / OTHER WORK</sub>
+---
 
-| Project | Focus |
-| :--- | :--- |
-| [Developer Portfolio ↗](https://github.com/Can-Ozan/Can-Ozan.github.io) | Personal website powered by GitHub data |
-| [YouTube Downloader Pro ↗](https://github.com/Can-Ozan/Youtube-Downloader-Pro-v7.0) | Desktop media utility |
-| [Password Strength Checker ↗](https://github.com/Can-Ozan/Password-Strength-Checker) | Local password analysis |
+## 📊 GitHub Activity
 
-[All repositories →](https://github.com/Can-Ozan?tab=repositories)
+<div align="center">
 
-<br />
+<a href="https://github.com/Can-Ozan">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Can-Ozan&amp;theme=github_dark" width="100%" alt="GitHub contribution activity" />
+</a>
 
-## Toolkit
+<a href="https://github.com/Can-Ozan?tab=repositories">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Can-Ozan&amp;theme=github_dark" width="48%" alt="GitHub statistics" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Can-Ozan&amp;theme=github_dark" width="48%" alt="Repository languages" />
+</a>
 
-| | |
-| :--- | :--- |
-| **Languages** | TypeScript · JavaScript · Python · Go |
-| **Web** | React · Node.js · Vite · Tailwind CSS |
-| **Engineering** | Git · Docker · CI/CD · Testing |
-
-<br />
+</div>
 
 ---
 
 <div align="center">
 
-**Less noise. More intent.**
+### Let's build something useful.
 
-<sub>DESIGNED TO BE USEFUL. BUILT WITH CARE.</sub>
+[![Visit Portfolio](https://img.shields.io/badge/Visit_My_Portfolio-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white)](https://can-ozan.github.io/)
+
+<sub>Thanks for stopping by! ⭐</sub>
 
 </div>
